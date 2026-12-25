@@ -1,0 +1,17 @@
+{
+  "name": "AIRTIME — Pass & Play TV Trivia",
+  "short_name": "AIRTIME",
+  "description": "Pass-and-play mobile TV trivia powered by live TVMaze data.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23171310'/%3E%3Crect x='14' y='14' width='164' height='164' rx='32' fill='none' stroke='%23e8b55a' stroke-opacity='0.35' stroke-width='4'/%3E%3Ctext x='96' y='118' text-anchor='middle' font-family='Georgia,serif' font-size='88' font-weight='700' fill='%23e8b55a'%3EA%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
